@@ -16,7 +16,7 @@ class Solution {
 
 ---------------------------------------------------------------------------------------------------------------------------
     
-// Alternate Approach: of take and skip with adjacent house taken or not taken condition check 
+// Alternate Approach: of take and skip with adjacent house taken or not taken condition check  
 class Solution {
     int dp[][] = new int[101][2];
     public int rob(int[] nums) {
