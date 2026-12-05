@@ -1,3 +1,5 @@
+// Dynamic Programming approach 
+
 class Solution {
     int dp[][] = new int[1001][1001]; //memoization array 
     public String longestPalindrome(String s) {
