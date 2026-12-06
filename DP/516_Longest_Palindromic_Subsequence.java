@@ -1,4 +1,4 @@
-class Solution {
+class Solution { 
     int max = 1;
     int dp[][] = new int[1002][1002];
     public int longestPalindromeSubseq(String s) {
