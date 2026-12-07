@@ -1,4 +1,4 @@
-class Solution {
+class Solution { 
     public long largestPerimeter(int[] nums) {
         Arrays.sort(nums);
         int n = nums.length;
