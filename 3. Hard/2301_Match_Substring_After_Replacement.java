@@ -1,4 +1,4 @@
-// Optimal + Brute Force 
+// Optimal + Brute Force Solution
 
 class Solution {
     public boolean matchReplacement(String s, String sub, char[][] mappings) {
