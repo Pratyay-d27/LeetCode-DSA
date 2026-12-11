@@ -1,4 +1,4 @@
-class Solution {
+class Solution { 
     public int maxCoins(int[] piles) {
         int n = piles.length;
         int turns = n / 3;
