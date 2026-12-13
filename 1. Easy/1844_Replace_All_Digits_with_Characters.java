@@ -1,4 +1,4 @@
-// 
+// Constant space complexity solution
 
 class Solution {
     public String replaceDigits(String s) {
