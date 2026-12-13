@@ -6,7 +6,7 @@ class Solution {
         for(int i = 0; i<s.length(); i++)
         {
             char ele = s.charAt(i);
-            if(i % 2 == 0) // if even index
+            if(i % 2 == 0) // if even index 
             ans += ele;
             else 
             {
