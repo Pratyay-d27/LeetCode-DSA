@@ -11,7 +11,7 @@ class Solution {
             else 
             {
                 char ch = s.charAt(i-1);
-                ch = (char) (ch + (s.charAt(i)) - '0'); // calculating the next characte
+                ch = (char) (ch + (s.charAt(i)) - '0'); // calculating the next character
                 ans += ch;
             }
         }
