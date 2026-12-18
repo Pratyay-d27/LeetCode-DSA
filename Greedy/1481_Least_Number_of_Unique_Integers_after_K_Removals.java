@@ -1,4 +1,4 @@
-class Solution {
+class Solution { 
     public int findLeastNumOfUniqueInts(int[] arr, int k) {
         HashMap<Integer, Integer> map = new HashMap<>();
         for(int ele: arr)
