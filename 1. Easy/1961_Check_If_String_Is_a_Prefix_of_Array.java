@@ -1,4 +1,4 @@
-// Optimized Brute Force 
+// Optimized Brute Force Approach
 
 class Solution {
     public boolean isPrefixString(String s, String[] words) {
