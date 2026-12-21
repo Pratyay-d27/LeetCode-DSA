@@ -1,4 +1,4 @@
-class Solution {
+class Solution { 
     public String breakPalindrome(String palindrome) {
         int n = palindrome.length();
         if(n == 1)
