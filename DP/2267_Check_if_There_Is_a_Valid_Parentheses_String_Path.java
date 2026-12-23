@@ -1,6 +1,6 @@
 // Dynamic Programming Solution  
  
-class Solution {
+class Solution { 
     int dp[][][]; //memoization 3D matrix 
     public boolean hasValidPath(char[][] grid) {
         int m = grid.length, n = grid[0].length;
