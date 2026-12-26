@@ -1,6 +1,6 @@
 class Solution {
     public List<Integer> toggleLightBulbs(List<Integer> bulbs) {
-        int freq[] = new int[102]; // approach using 
+        int freq[] = new int[102]; // approach using frequency 
         for(int ele: bulbs)
         freq[ele]++;
 
