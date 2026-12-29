@@ -1,4 +1,4 @@
-class Solution {
+class Solution { 
     int max = Integer.MIN_VALUE;
     public int maxLength(List<String> arr) {
         solve(0, "", arr);
