@@ -20,6 +20,6 @@ class Solution {
                 return key;
             }
         }
-        return "";
+        return ""; // if k > (no of unique elements)
     }
 }
