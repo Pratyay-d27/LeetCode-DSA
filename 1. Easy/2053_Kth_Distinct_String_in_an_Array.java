@@ -1,6 +1,6 @@
 class Solution {
     public String kthDistinct(String[] arr, int k) {
-        LinkedHashMap<String, Integer> map = new LinkedHashMap<>(); // using 
+        LinkedHashMap<String, Integer> map = new LinkedHashMap<>(); // using linkedinhashmap so that it maintains 
         for(String ele: arr)
         {
             if(map.containsKey(ele) == false)
