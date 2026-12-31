@@ -45,7 +45,10 @@ With **530+ problems solved on LeetCode** and **250+ solutions documented here**
 
 ---
 
--->
+
+
+
+<!--
 ## 📊 Problem-Solving Highlights
 
 <div align="center">
@@ -78,6 +81,9 @@ With **530+ problems solved on LeetCode** and **250+ solutions documented here**
 ---
 
 -->
+
+
+
 
 ## 🧩 Repository Structure
 
@@ -157,10 +163,10 @@ Solutions are categorized to make navigation and topic-wise revision easier.
 <div align="center">
 
 <!-- Lifetime GitHub Stats -->
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Pratyay-d27&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" />
 
 <!-- Most Used Languages -->
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pratyay-d27&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 
 </div>
 
@@ -171,7 +177,7 @@ Solutions are categorized to make navigation and topic-wise revision easier.
 <div align="center">
 
 <!-- All-time contribution calendar -->
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_GITHUB_USERNAME&theme=tokyonight" width="100%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Pratyay-d27&theme=tokyonight" width="100%"/>
 
 </div>
 
