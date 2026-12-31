@@ -99,35 +99,36 @@ Solutions are categorized to make navigation and topic-wise revision easier.
 
 ---
 
+
 ## 📁 Explore Solutions
 
 <div align="center">
 
 <a href="./Easy/">
-<img src="https://img.shields.io/badge/EASY-Explore%20Solutions-2ea44f?style=for-the-badge&logo=leetcode&logoColor=white"/>
+<img src="https://img.shields.io/badge/01-EASY-2ea44f?style=for-the-badge&logo=leetcode&logoColor=white"/>
 </a>
 
 <a href="./Medium/">
-<img src="https://img.shields.io/badge/MEDIUM-Explore%20Solutions-DAA520?style=for-the-badge&logo=leetcode&logoColor=white"/>
+<img src="https://img.shields.io/badge/02-MEDIUM-DAA520?style=for-the-badge&logo=leetcode&logoColor=white"/>
 </a>
 
 <a href="./Hard/">
-<img src="https://img.shields.io/badge/HARD-Explore%20Solutions-dc3545?style=for-the-badge&logo=leetcode&logoColor=white"/>
+<img src="https://img.shields.io/badge/03-HARD-dc3545?style=for-the-badge&logo=leetcode&logoColor=white"/>
 </a>
 
 <br/><br/>
-
-<a href="./DP/">
-<img src="https://img.shields.io/badge/DYNAMIC%20PROGRAMMING-Explore%20Solutions-8957e5?style=for-the-badge&logo=codeforces&logoColor=white"/>
-</a>
 
 <a href="./Greedy/">
 <img src="https://img.shields.io/badge/GREEDY-Explore%20Solutions-0d9488?style=for-the-badge&logo=gitbook&logoColor=white"/>
 </a>
 
-</div>
+<a href="./DP/">
+<img src="https://img.shields.io/badge/DYNAMIC%20PROGRAMMING-Explore%20Solutions-8957e5?style=for-the-badge&logo=codeforces&logoColor=white"/>
+</a>
 
+</div>
 ---
+
 
 ## 📈 LeetCode Statistics
 
@@ -154,33 +155,6 @@ Solutions are categorized to make navigation and topic-wise revision easier.
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Pratyay-d27&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
 
 </div>
-
----
-
-
-## 💻 GitHub Statistics
-
-<div align="center">
-
-<!-- Lifetime GitHub Stats -->
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Pratyay-d27&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" />
-
-<!-- Most Used Languages -->
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pratyay-d27&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-
-</div>
-
----
-
-## 📊 Contribution Overview
-
-<div align="center">
-
-<!-- All-time contribution calendar -->
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Pratyay-d27&theme=tokyonight" width="100%"/>
-
-</div>
-
 
 ---
 
