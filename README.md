@@ -162,11 +162,6 @@ Solutions are categorized to make navigation and topic-wise revision easier.
 
 ---
 
-## 🎯 The Journey Continues
-
-This repository is continuously evolving as I solve more problems, explore new algorithmic concepts, and improve existing solutions.
-
-### Keep Learning. Keep Solving. Keep Growing. 🚀
-
+### 🎯 The Journey Continues. Keep Learning. Keep Solving. Keep Growing. 🚀
 
 </div>
