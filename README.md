@@ -1,13 +1,3 @@
-# LeetCode-DSA
-
-
-
-
-
-
-
-
-
 <!-- ===================================================== -->
 <!--                    HEADER                              -->
 <!-- ===================================================== -->
@@ -127,7 +117,7 @@ Solutions are categorized to make navigation and topic-wise revision easier.
 </a>
 
 </div>
----
+
 
 
 ## 📈 LeetCode Statistics
