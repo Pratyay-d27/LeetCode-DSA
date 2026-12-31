@@ -41,12 +41,11 @@ This repository is a collection of my Data Structures and Algorithms practice, w
 
 With **530+ problems solved on LeetCode** and **250+ solutions documented here**, this repository reflects my continuous effort to strengthen problem-solving skills, understand algorithmic patterns, and write efficient code.
 
-Every solution is organized by difficulty and topic to make learning, revision, and reference easier.
-
 > **One problem at a time. One concept at a time. Constant improvement.**
 
 ---
 
+-->
 ## 📊 Problem-Solving Highlights
 
 <div align="center">
@@ -77,6 +76,8 @@ Every solution is organized by difficulty and topic to make learning, revision, 
 </div>
 
 ---
+
+-->
 
 ## 🧩 Repository Structure
 
@@ -150,19 +151,30 @@ Solutions are categorized to make navigation and topic-wise revision easier.
 
 ---
 
+
 ## 💻 GitHub Statistics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Pratyay-d27&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<!-- Lifetime GitHub Stats -->
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" />
 
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Pratyay-d27&theme=tokyonight&hide_border=true" />
-
-<br/><br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pratyay-d27&layout=compact&theme=tokyonight&hide_border=true" />
+<!-- Most Used Languages -->
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 
 </div>
+
+---
+
+## 📊 Contribution Overview
+
+<div align="center">
+
+<!-- All-time contribution calendar -->
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_GITHUB_USERNAME&theme=tokyonight" width="100%"/>
+
+</div>
+
 
 ---
 
@@ -184,12 +196,7 @@ Solutions are categorized to make navigation and topic-wise revision easier.
 
 This repository is continuously evolving as I solve more problems, explore new algorithmic concepts, and improve existing solutions.
 
-My goal isn't just to increase the problem count — it's to develop a deeper understanding of algorithms, improve efficiency, and become a better problem solver.
-
-<div align="center">
-
 ### Keep Learning. Keep Solving. Keep Growing. 🚀
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer&animation=fadeIn" width="100%"/>
 
 </div>
