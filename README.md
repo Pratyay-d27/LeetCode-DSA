@@ -104,15 +104,15 @@ Solutions are categorized to make navigation and topic-wise revision easier.
 
 <div align="center">
 
-<a href="./Easy/">
+<a href="./1.%20Easy/">
 <img src="https://img.shields.io/badge/01-EASY-2ea44f?style=for-the-badge&logo=leetcode&logoColor=white"/>
 </a>
 
-<a href="./Medium/">
+<a href="./2.%20Medium/">
 <img src="https://img.shields.io/badge/02-MEDIUM-DAA520?style=for-the-badge&logo=leetcode&logoColor=white"/>
 </a>
 
-<a href="./Hard/">
+<a href="./3.%20Hard/">
 <img src="https://img.shields.io/badge/03-HARD-dc3545?style=for-the-badge&logo=leetcode&logoColor=white"/>
 </a>
 
