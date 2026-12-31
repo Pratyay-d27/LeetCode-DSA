@@ -32,7 +32,7 @@ class Solution {
         for(var ele: map.entrySet())
         {
             ArrayList<Integer> list = ele.getValue();
-            if(list.size() == edges.length) // star node is connected to all other 
+            if(list.size() == edges.length) // star node is connected to all other nodes
             return ele.getKey();
         }
         return -1;
