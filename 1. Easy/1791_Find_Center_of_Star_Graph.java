@@ -1,6 +1,6 @@
 class Solution {
     public int findCenter(int[][] edges) {
-        HashMap<Integer, ArrayList<Integer>> map = new HashMap<>();
+        HashMap<Integer, ArrayList<Integer>> map = new HashMap<>(); // 
         for(int ele[]: edges)
         {
             if(map.containsKey(ele[0]) == false)
